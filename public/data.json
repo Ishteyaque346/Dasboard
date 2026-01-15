@@ -1,0 +1,41 @@
+{
+  "totalInvestments": 250000,
+  "dailyROI": [
+    {
+      "date": "2026-01-10",
+      "roi": 1200
+    },
+    {
+      "date": "2026-01-11",
+      "roi": 1500
+    }
+  ],
+  "levelIncome": [
+    {
+      "level": 1,
+      "income": 5000
+    },
+    {
+      "level": 2,
+      "income": 3200
+    }
+  ],
+  "referrals": {
+    "name": "User A",
+    "children": [
+      {
+        "name": "User B",
+        "children": [
+          {
+            "name": "User D",
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "User C",
+        "children": []
+      }
+    ]
+  }
+}
